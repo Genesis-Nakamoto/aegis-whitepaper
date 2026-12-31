@@ -1,4 +1,4 @@
-AEGIS: Quantum-Resistant Custody for Bitcoin
+AEGIS: A Bitcoin Sidechain with Post-Quantum Signatures
 
 This repository holds the AEGIS white paper, AEGIS-Whitepaper.pdf.
 
